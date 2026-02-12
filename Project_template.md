@@ -239,3 +239,34 @@ knowledge_base/
 │   └── ... 
 └── terms_map.json              # Полный словарь замен
 ```
+
+# Задание 3. Создание векторного индекса базы знаний
+
+1. Код, с помощью которого создавался и сохранялся индекс
+[build_index.py](build_index.py)
+
+2. Установить зависимости
+```shell
+
+pip install langchain-text-splitters
+pip install sentence-transformers
+pip install faiss-cpu
+pip install numpy tqdm
+```
+
+3. Запустить скрипт
+```shell
+
+python build_index.py
+```
+
+4. Выберить опцию 1 (Построить новый индекс)
+5. Созданный индекс
+[faiss.index](vector_index_faiss/faiss.index)
+
+Краткое описание:
+- Модель: all-MiniLM-L6-v2
+- база знаний [Agent_Smith.txt](knowledge_base/modified/Agent_Smith.txt)
+- Чанков: 582
+- Время построения: 13.2 сек
+- Пример запроса к индексу: ![Пример запроса к индексу.png](%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80%20%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D0%B0%20%D0%BA%20%D0%B8%D0%BD%D0%B4%D0%B5%D0%BA%D1%81%D1%83.png)

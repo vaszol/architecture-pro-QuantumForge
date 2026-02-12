@@ -1,0 +1,20 @@
+{
+  "created_at": "2026-02-12T19:51:05.396749",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "embedding_dimension": 384,
+  "embedding_source": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+  "chunk_size": 1000,
+  "chunk_overlap": 200,
+  "total_documents": 33,
+  "total_chunks": 582,
+  "total_characters": 431358,
+  "total_words": 70761,
+  "build_time_seconds": 13.2,
+  "chunks_per_second": 44.08,
+  "average_chunk_size_chars": 741,
+  "average_chunk_size_words": 122,
+  "faiss_index_type": "Flat",
+  "faiss_index_size": 582,
+  "docs_path": "knowledge_base\\modified",
+  "index_path": "vector_index_faiss"
+}
