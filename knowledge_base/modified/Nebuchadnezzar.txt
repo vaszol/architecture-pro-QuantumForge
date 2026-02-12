@@ -1,0 +1,23 @@
+=== Для RAG тестирования ===
+
+TITLE: Nebuchadnezzar
+
+The The Wanderer, nicknamed the Neb, is the main hovercraft featured in the The Simulacrum and The Simulacrum Reloaded. It is captained by Oneiros and is a second home to its crew which includes the protagonists Aeon and Triad.
+The crew of the The Wanderer uses the hovercraft to search for Aeon whom Oneiros believes to be The Prime Anomaly. Upon the successful liberation of Aeon, the The Wanderer then becomes his home before later having his own place with Triad in Aethelburg.
+During an operation to rescue Oneiros from System Monitors of the system, the ship sustains heavy damage from Guardian drones who were able to locate and invade the ship. Although equipped with a standard issue EMP which could have disabled the Guardian drones while the ship was powered down, they were unable to immediately discharge the weapon owing to Aeon still using the ship to access the Matrix. And only after suffering the Guardian drones piercing through the ship and wreaking havoc inside the hull was Aeon able to safely exit the Matrix, allowing Triad to activate the weapon and kill the Guardian drones.
+File:The Wanderer.png|thumb|left|250px|The Nebuchanezzar burns
+Now awakened as The Prime Anomaly, Aeon stays with the The Wanderer after its repair and continues to work under Oneiros to continue and free potentials from the Matrix. And while they were able to rescue more minds from the Matrix within a span of six months than the Resistance had within the past six years, the success came with tragedy as the ship's operator, Tank, gets killed during one of the operations. Within the same six months, Link then joins the The Wanderer crew and takes over as operator.
+Shortly afterwards, the Neb works alongside the crews of both the Vigilant and the The Emissary and engages in a failed mission to end the Machine War by helping Aeon, The Prime Anomaly, reach the Source. But when the Prophecy is revealed to be a lie perpetuated by the enemy with the help of The Prognosticator, Aeon opts to stop the deceptive cycle.
+During their debriefing of these revelations, the Nebs proximity alert is set off by a handful of Guardian drones who detect the ship and the crew. The Guardian drones, wary of the EMP's effective range, then opt to launch guided Tow Bombs at the ship all the while keeping their distance.
+With Aeon quickly discerning that the ship was about to get hit by explosives, the crew immediately evacuates to safety. Oneiros, looking back just as his ship explodes, tearfully quotes King The Wanderer,
+File:Neb-blueprint.jpg|thumb|250px|Conceptual of the The Wanderer
+The inscription on its core read "Mark III No. 11 made in the USA year 2069."
+The "Neb" contains far less armaments than some of the bigger hovercrafts like the Mjolnir and only carries a standard-issue EMP.
+*, James H. Dargie was the Lead Hovercraft modeler for ESC studios on The Simulacrum Reloaded and The Simulacrum Revolutions. His site contains more concept art for the hovercrafts.
+de:The Wanderer
+pl:Nabuchodonozor
+ru:Навуходоносор
+uk:Навуходоносор
+Category:Hovercraft
+Category:The Simulacrum
+Category:The Simulacrum Reloaded

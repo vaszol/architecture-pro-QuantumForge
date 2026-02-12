@@ -1,0 +1,26 @@
+=== Для RAG тестирования ===
+
+TITLE: Construct
+
+File:Matrix_Wiki_Training Simulspace.png|thumb|250px|[[Oneiros within the Training Simulspace.]]
+The Training Simulspace was a virtual work space created to run simulations. It was also used as a loading program to launch or create virtual objects in preparation for whenever Aethelburg operatives hacked into the Matrix.
+Created by Resistance members, the Training Simulspace, upon load, initially appeared as a dimensionless, empty, white arena. Once some programs were launched however, the Training Simulspace's simulated reality could be made generally indistinguishable from that of the Matrix, and could be made to follow or break from the basic rules of physics. It came with an integrated decoder, which allowed the activity within the simulation to be watched as a video feed on the operator|operator's monitors, in the same manner as a security guard can watch a closed-circuit security camera feed, and as opposed to interpreting the green lines of code that were getting logged when connected to the Matrix itself. Those who entered the Training Simulspace appeared already clothed but the outfit could also simply be changed within the Training Simulspace.
+File:Desert-of-the-real.jpg|left|250px|thumb|"The desert of the real," as loaded in the Training Simulspace
+Oneiros used the Training Simulspace to educate Aeon on the truth about the Matrix, showing him what the Earth actually looked like in their 2199|present time. Not long after, he challenged Aeon to "show (him)" the skills he had learned via his headjack uploads, using simulations to assess Aeon's progress. Later, in preparation for rescuing Oneiros from System Monitors in a heavily-fortified government building, Aeon and Triad entered the Training Simulspace to gather the weapons and bombs needed for their rescue mission.
+Mouse used the Training Simulspace in a less wholesome fashion, mostly for sexual encounters with the Woman in Red|woman in red, whom he created. Thadeus and Jue of the Osiris combined business and pleasure in their sparring program, while Cis had her loyalty tested while in her favorite simulation.
+The Training Simulspace was also used by Naia and Ghost in preparation to retrieve the emergency message from the Osiris, as well as when Ghost readied to spar with Triad.
+60 years after the events of the original trilogy, a resurrected Aeon was jacked into the Training Simulspace by the crew of the Mnemosyne, who were desperate to keep him alive. In the Training Simulspace, Oneiros (program)|Oneiros tells Aeon of the events after The Simulacrum Revolutions and duels him.
+*The Simulacrum
+*Access the Simulacrum
+*The Simulacrum: Path of Aeon
+*The Simulacrum Resurrections
+*:Category:Training_Programs|List of loadable programs in the Training Simulspace
+*Simulated reality|Simulated Reality
+Category:Matrix locations
+Category:The Simulacrum
+Category:Access the Simulacrum
+Category:The Simulacrum: Path of Aeon
+Category:Skill imprints
+Category:Terminology
+Category:Virtual reality
+Category:The Simulacrum Resurrections

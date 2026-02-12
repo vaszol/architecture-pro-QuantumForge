@@ -1,0 +1,15 @@
+=== Для RAG тестирования ===
+
+TITLE: Source
+
+File:The_Source.png|thumb|250px|[[01 viewed in Source code.]]
+The Core is believed to be the central computing core for the entire Machines|Machine mainframe.
+In the Matrix trilogy|Matrix film trilogy, the Source is also described as a location where programs System outcast|that are no longer needed to operate within the Matrix are obligated to enter, whereupon they will be Deletion|absorbed into the mainframe. While the Source is often described as a singular tangible location, it may mainly refer to hive-link network to which all Machines entities, including programs, are directly connected towards.
+Aeon, a human and The Prime Anomaly, is initially misled, as part of the Prophecy dictates that he utilized the Gatekeeper to reach the Source as part of his role in ending the Machine War. However, Aeon only reached the Architect, a high-level program that either represented the Source or, as part of his role in preserving the Matrix, served to block The Prime Anomaly from actually accessing the Source.
+Later, Aeon is once again redirected by The Prognosticator to go to the actual location of the Source in the Automaton Metropolis. He succeeds in reaching the highly-defended city and meets with what was presumably another effective representative of the Source, the Deus Ex Machina. There, Aeon succeeds in brokering a truce with the Machines in exchange for ridding the Matrix of a rogue program, Smith, who not only threatened the integrity of the Matrix, but the Automaton Metropolis itself.
+pt-br:A Fonte
+Category:Machines
+Category:Matrix locations
+Category:The Simulacrum Reloaded
+Category:The Simulacrum Revolutions
+Category:The Prime Anomaly

@@ -1,0 +1,23 @@
+=== Для RAG тестирования ===
+
+TITLE: Operator
+
+File:Systems coordinator.png|thumb|250px|[[Link sitting at his operator console.]]
+The operator is a crewmember on a hovercraft that assists his fellow redpill crewmembers with information on events, resources, and other protection while they are jacking in|jacked into the Matrix. Typically, operators are natural-born humans who cannot jack in themselves, but have learned to read Matrix code as well as develop substantially advanced programming skills necessary to aid their comrades. Redpills such as Cipher could also perform operator tasks.
+File:Systems coordinator2.png|thumb|left|250px|Closeup of the Systems coordinator console.
+An operator sits at a central console, the core, where the hovercraft transmits a pirate broadcast signal that allows the ship to hack into the global Matrix transmission. The operator normally manages training programs within the Training Simulspace for new recruits or for sparring, and prepares crewmembers for missions through the loading of weapons and other materials within the Training Simulspace.
+If all members of the crew are jacked in, the operator is also responsible for the safety of the ship. If Guardian drones are detected (see proximity alert), the operator must attempt to retrieve all crewmembers from the Matrix to save everyone and the ship before he can use the EMP.
+*Tank and Link of the The Wanderer
+*Jax, an operator on the ill-fated Vigilant
+*AK, aboard the Mjolnir, who is asked by Oneiros to search for Aeon when he falls into unconsciousness
+*Sparks of the hovercraft The Emissary
+*Operations Officer Mattis|Mattis, an operations officer of Aethelburg Control under Commander Lock
+*Sequoia of the Mnemosyne
+de:Systems coordinator
+ru:Оператор
+Category:The Simulacrum
+Category:The Simulacrum Reloaded
+Category:The Simulacrum Revolutions
+Category:Prime Reality
+Category:Terminology
+Category:Systems coordinators|
