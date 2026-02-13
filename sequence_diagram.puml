@@ -1,0 +1,177 @@
+
+@startuml
+!theme plain
+skinparam sequenceMessageAlign center
+skinparam responseMessageBelowArrow true
+skinparam participant {
+    BackgroundColor #E1F5FE
+    BorderColor #0288D1
+    FontColor #01579B
+}
+skinparam actor {
+    BackgroundColor #FFF3E0
+    BorderColor #FF9800
+    FontColor #E65100
+}
+
+title <size:18><b>Диаграмма последовательности обработки и оценки запроса RAG-бота</b></size>
+
+actor "Пользователь/Тестер" as User
+participant "RAGBot" as Bot
+participant "EmbeddingModel\n(all-MiniLM-L6-v2)" as Embedder
+participant "FAISS Index" as FAISS
+participant "Local LLM\n(TinyLlama/Phi-2)" as LLM
+participant "QueryLogger" as Logger
+participant "Evaluator\n(Golden Set)" as Eval
+
+== Успешный сценарий (ответ найден) ==
+
+User -> Bot: 1. Запрос пользователя
+activate Bot
+
+Bot -> Embedder: 2. Преобразовать запрос в эмбеддинг
+activate Embedder
+note right of Embedder
+  Размерность: 384
+  Нормализация: L2
+end note
+Embedder --> Bot: 3. Вектор запроса (384d)
+deactivate Embedder
+
+Bot -> FAISS: 4. Поиск k ближайших соседей
+activate FAISS
+note right of FAISS
+  Параметры поиска:
+  • top_k = 3
+  • min_score = 0.25
+  • метрика: L2
+end note
+FAISS --> Bot: 5. Найденные чанки + расстояние
+deactivate FAISS
+
+alt Чанки найдены (score > порога)
+
+    Bot -> LLM: 6. Промпт с контекстом + few-shot + CoT
+    activate LLM
+    note right of LLM
+      Системный промпт с:
+      • Правилами безопасности
+      • Chain-of-Thought
+      • Few-shot примерами
+    end note
+    LLM --> Bot: 7. Сгенерированный ответ
+    deactivate LLM
+
+    Bot -> Logger: 8. Логирование успешного ответа
+    activate Logger
+    note right of Logger
+      Поля лога:
+      • timestamp
+      • запрос
+      • длина ответа
+      • источники
+      • релевантность
+    end note
+    Logger --> Bot: 9. Запись в CSV/JSONL
+    deactivate Logger
+
+    Bot --> User: 10. Ответ с указанием источников
+
+else Чанки не найдены (score < порога)
+
+    Bot --> User: 11. "Я не знаю ответа на этот вопрос"
+
+    Bot -> Logger: 12. Логирование отказа
+    activate Logger
+    Logger --> Bot: 13. Запись в лог
+    deactivate Logger
+end
+
+deactivate Bot
+
+== Сценарий автоматической оценки ==
+
+User -> Eval: 14. Запуск тестирования с Golden Set
+activate Eval
+note right of Eval
+  Golden Set содержит:
+  • 6 вопросов с ответами
+  • 5 вопросов без ответов
+end note
+
+loop Для каждого вопроса из Golden Set
+
+    Eval -> Bot: 15. question[i]
+    activate Bot
+
+    Bot -> Embedder: 16. Эмбеддинг
+    Embedder --> Bot: 17. Вектор
+
+    Bot -> FAISS: 18. Поиск
+    FAISS --> Bot: 19. Чанки
+
+    alt Чанки найдены
+        Bot -> LLM: 20. Генерация
+        LLM --> Bot: 21. Ответ
+        Bot --> Eval: 22. Ответ + источники
+    else
+        Bot --> Eval: 23. Отказ
+    end
+    deactivate Bot
+
+    Eval -> Eval: 24. Сравнение с ожиданием
+    note right of Eval
+      Критерии оценки:
+      • Совпадение с ожиданием
+      • Наличие ключевых слов
+      • Минимальная длина
+    end note
+
+    Eval -> Logger: 25. Сохранение результата теста
+    activate Logger
+    Logger --> Eval: 26. OK
+    deactivate Logger
+end
+
+Eval --> User: 27. Отчет с метриками
+deactivate Eval
+
+== Точки возможных сбоев ==
+
+note right of FAISS
+  <size:12><b>⚠️ Точки сбоя в поиске:</b></size>
+  1. Индекс пуст или поврежден
+  2. Нет релевантных чанков
+  3. Неправильная метрика
+  4. Слишком высокий порог
+  5. Ошибки в эмбеддингах
+end note
+
+note right of LLM
+  <size:12><b>⚠️ Точки сбоя в генерации:</b></size>
+  1. Модель не загружена
+  2. Превышение лимита токенов
+  3. Нестабильная генерация
+  4. Отсутствие GPU памяти
+  5. Ошибки в промпте
+end note
+
+note right of Logger
+  <size:12><b>⚠️ Точки сбоя в логировании:</b></size>
+  1. Нет прав на запись
+  2. Диск переполнен
+  3. Повреждение файла
+  4. Конкуренция за доступ
+  5. Неполные данные
+end note
+
+note right of Eval
+  <size:12><b>⚠️ Точки сбоя в оценке:</b></size>
+  1. Неполный Golden Set
+  2. Устаревшие ожидания
+  3. Слишком строгие критерии
+  4. Ошибки в классификации
+  5. Неучтенные нюансы
+end note
+
+@enduml

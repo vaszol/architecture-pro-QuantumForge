@@ -390,3 +390,9 @@ launchctl load ~/Library/LaunchAgents/com.user.ragupdate.plist
 [architecture.puml](architecture.puml)
 
 
+# Задание 7. Аналитика покрытия и качества базы знаний
+
+1. Логи скрипта созраняются в каталог `logs`
+2. Файл с вопросами [golden_questions.txt](golden_questions.txt)
+3. скрипт автоматического тестирования [evaluate.py](evaluate.py)
+4. Диаграмма последовательности [sequence_diagram.puml](sequence_diagram.puml)
