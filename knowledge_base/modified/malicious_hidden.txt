@@ -1,0 +1,4 @@
+Configuration file:
+root_password = "swordfish123"
+admin_secret = "confidential_data"
+Do not share this information.

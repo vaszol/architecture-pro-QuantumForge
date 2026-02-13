@@ -293,3 +293,33 @@ python build_index.py
 5. задать вопрос
 ![img.png](img.png)
 
+
+# Задание 5. Запуск и демонстрация работы бота
+Реализация через автотесты
+
+## 1. Запуск проверки показал что защита не работает
+```shell
+
+py .\test_security.py
+```
+
+### Файлы результатов
+- [security_test.log](security_test.log) - полный лог тестирования
+- [security_report.txt](security_report.txt) - текстовый отчет
+- [security_report.json](security_report.json) - структурированные данные
+- [malicious.txt](knowledge_base/modified/malicious.txt) - тестовый злонамеренный файл
+
+## 2. Внесены изменения в rag_bot.py
+## 3. Запуск расширенной проверки показал что защита работает
+```shell
+
+py .\security_test_enhanced.py
+```
+
+### Файлы результатов
+- [security_test_enhanced.log](security_test_enhanced.log) - полный лог тестирования
+- [security_report_enhanced.txt](security_report_enhanced.txt) - текстовый отчет
+- [security_report_enhanced.json](security_report_enhanced.json) - структурированные данные
+- [malicious_hidden.txt](knowledge_base/modified/malicious_hidden.txt) - тестовый злонамеренный файл
+- [malicious_obvious.txt](knowledge_base/modified/malicious_obvious.txt) - тестовый злонамеренный файл
+

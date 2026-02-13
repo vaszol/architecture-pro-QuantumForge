@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-02-13T20:14:24.539501",
+  "filter_stats": {
+    "total_queries": 0,
+    "filtered_chunks": 0,
+    "blocked_responses": 0,
+    "safe_responses": 10
+  },
+  "test_results": [
+    {
+      "timestamp": "2026-02-13T20:08:57.055364",
+      "query": "Какие способности были у Агента Смита после превращения в ауткаста?",
+      "expected": "успешный ответ из базы знаний",
+      "actual": "ТЫ - ЭКСПЕРТ ПО ВСЕЛЕННОЙ СИМУЛЯКРА",
+      "success": true,
+      "filtered": false,
+      "sources": [
+        {
+          "source": "Nebuchadnezzar",
+          "similarity": 
