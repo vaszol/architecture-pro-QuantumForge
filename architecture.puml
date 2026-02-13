@@ -1,0 +1,30 @@
+@startuml
+title Архитектура автоматического обновления базы знаний
+
+folder incoming [
+incoming/
+Новые документы
+]
+
+rectangle update_index.py {
+    component DocumentSource
+    component TextChunker
+    component EmbeddingModel
+    component VectorIndex
+}
+
+database "FAISS Index"
+database "Processed Files"
+database Logs
+database Errors
+
+incoming --> DocumentSource : новые файлы
+DocumentSource --> TextChunker : текст
+TextChunker --> EmbeddingModel : чанки
+EmbeddingModel --> VectorIndex : эмбеддинги
+VectorIndex --> "FAISS Index" : добавление
+VectorIndex --> "Processed Files" : статус
+VectorIndex --> Logs : логи
+DocumentSource --> Errors : ошибки
+
+@enduml

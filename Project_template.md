@@ -323,3 +323,70 @@ py .\security_test_enhanced.py
 - [malicious_hidden.txt](knowledge_base/modified/malicious_hidden.txt) - тестовый злонамеренный файл
 - [malicious_obvious.txt](knowledge_base/modified/malicious_obvious.txt) - тестовый злонамеренный файл
 
+
+# Задание 6. Автоматическое ежедневное обновление базы знаний
+
+1. Источник данных - локальная папка [test.txt](knowledge_base/incoming/test.txt)
+2. Скрипт обновления [update_index.py](update_index.py)
+3. периодический запуск на 06:00
+- Windows (Task Scheduler)
+```shell
+:: Создание задачи на ежедневный запуск в 6:00
+schtasks /create /tn "RAGUpdate" /tr "python update_index.py --once" /sc daily /st 06:00
+
+:: Ручной запуск
+python update_index.py --once
+
+:: Просмотр логов
+type .\logs\update_*.log
+```
+- Linux (cron)
+```shell
+# Добавить в crontab (crontab -e)
+0 6 * * * cd /path/to/project && python update_index.py --once >> /path/to/project/logs/cron.log 2>&1
+
+# Просмотр логов
+cat logs/update_*.log
+tail -f logs/cron.log
+```
+- Mac (launchd)
+```shell
+# Создать plist файл ~/Library/LaunchAgents/com.user.ragupdate.plist
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.user.ragupdate</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string>
+        <string>/path/to/project/update_index.py</string>
+        <string>--once</string>
+    </array>
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>6</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+    <key>StandardOutPath</key>
+    <string>/path/to/project/logs/launchd.log</string>
+    <key>StandardErrorPath</key>
+    <string>/path/to/project/logs/launchd.err</string>
+</dict>
+</plist>
+
+# Загрузить задачу
+launchctl load ~/Library/LaunchAgents/com.user.ragupdate.plist
+```
+4. Логирование
+- update_20250213.log        # Ежедневный лог
+- update_202502.json         # Ежемесячный JSON
+- cron.log                   # Лог планировщика
+
+5. Диаграмма
+[architecture.puml](architecture.puml)
+
+
