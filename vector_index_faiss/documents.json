@@ -1,0 +1,233 @@
+{
+  "Agent_Smith": {
+    "file_path": "knowledge_base\\modified\\Agent_Smith.txt",
+    "total_chunks": 67,
+    "total_chars": 51966,
+    "total_words": 8444,
+    "processed_at": "2026-02-12T19:50:55.120397"
+  },
+  "Animatrix": {
+    "file_path": "knowledge_base\\modified\\Animatrix.txt",
+    "total_chunks": 7,
+    "total_chars": 6241,
+    "total_words": 1000,
+    "processed_at": "2026-02-12T19:50:55.121039"
+  },
+  "Blue_pill": {
+    "file_path": "knowledge_base\\modified\\Blue_pill.txt",
+    "total_chunks": 4,
+    "total_chars": 2954,
+    "total_words": 437,
+    "processed_at": "2026-02-12T19:50:55.121419"
+  },
+  "Construct": {
+    "file_path": "knowledge_base\\modified\\Construct.txt",
+    "total_chunks": 4,
+    "total_chars": 3077,
+    "total_words": 446,
+    "processed_at": "2026-02-12T19:50:55.121827"
+  },
+  "Cypher": {
+    "file_path": "knowledge_base\\modified\\Cypher.txt",
+    "total_chunks": 12,
+    "total_chars": 9406,
+    "total_words": 1523,
+    "processed_at": "2026-02-12T19:50:55.122421"
+  },
+  "Deja_vu": {
+    "file_path": "knowledge_base\\modified\\Deja_vu.txt",
+    "total_chunks": 6,
+    "total_chars": 4250,
+    "total_words": 696,
+    "processed_at": "2026-02-12T19:50:55.122887"
+  },
+  "Exile": {
+    "file_path": "knowledge_base\\modified\\Exile.txt",
+    "total_chunks": 12,
+    "total_chars": 8611,
+    "total_words": 1367,
+    "processed_at": "2026-02-12T19:50:55.123415"
+  },
+  "Jacking_in": {
+    "file_path": "knowledge_base\\modified\\Jacking_in.txt",
+    "total_chunks": 5,
+    "total_chars": 4036,
+    "total_words": 622,
+    "processed_at": "2026-02-12T19:50:55.123832"
+  },
+  "Keymaker": {
+    "file_path": "knowledge_base\\modified\\Keymaker.txt",
+    "total_chunks": 3,
+    "total_chars": 2503,
+    "total_words": 411,
+    "processed_at": "2026-02-12T19:50:55.124139"
+  },
+  "Machine_City": {
+    "file_path": "knowledge_base\\modified\\Machine_City.txt",
+    "total_chunks": 5,
+    "total_chars": 4193,
+    "total_words": 586,
+    "processed_at": "2026-02-12T19:50:55.124498"
+  },
+  "Matrix_digital_rain": {
+    "file_path": "knowledge_base\\modified\\Matrix_digital_rain.txt",
+    "total_chunks": 11,
+    "total_chars": 9551,
+    "total_words": 1532,
+    "processed_at": "2026-02-12T19:50:55.125046"
+  },
+  "Matrix_Reloaded": {
+    "file_path": "knowledge_base\\modified\\Matrix_Reloaded.txt",
+    "total_chunks": 23,
+    "total_chars": 18071,
+    "total_words": 2894,
+    "processed_at": "2026-02-12T19:50:55.125926"
+  },
+  "Matrix_Revolutions": {
+    "file_path": "knowledge_base\\modified\\Matrix_Revolutions.txt",
+    "total_chunks": 24,
+    "total_chars": 18382,
+    "total_words": 3010,
+    "processed_at": "2026-02-12T19:50:55.126789"
+  },
+  "Merovingian": {
+    "file_path": "knowledge_base\\modified\\Merovingian.txt",
+    "total_chunks": 17,
+    "total_chars": 11710,
+    "total_words": 1899,
+    "processed_at": "2026-02-12T19:50:55.127457"
+  },
+  "Morpheus": {
+    "file_path": "knowledge_base\\modified\\Morpheus.txt",
+    "total_chunks": 29,
+    "total_chars": 20240,
+    "total_words": 3325,
+    "processed_at": "2026-02-12T19:50:55.128387"
+  },
+  "Nebuchadnezzar": {
+    "file_path": "knowledge_base\\modified\\Nebuchadnezzar.txt",
+    "total_chunks": 5,
+    "total_chars": 3172,
+    "total_words": 517,
+    "processed_at": "2026-02-12T19:50:55.128749"
+  },
+  "Neo": {
+    "file_path": "knowledge_base\\modified\\Neo.txt",
+    "total_chunks": 103,
+    "total_chars": 82489,
+    "total_words": 13604,
+    "processed_at": "2026-02-12T19:50:55.133152"
+  },
+  "Niobe": {
+    "file_path": "knowledge_base\\modified\\Niobe.txt",
+    "total_chunks": 31,
+    "total_chars": 25289,
+    "total_words": 4390,
+    "processed_at": "2026-02-12T19:50:55.134536"
+  },
+  "Operator": {
+    "file_path": "knowledge_base\\modified\\Operator.txt",
+    "total_chunks": 2,
+    "total_chars": 1926,
+    "total_words": 272,
+    "processed_at": "2026-02-12T19:50:55.134974"
+  },
+  "Persephone": {
+    "file_path": "knowledge_base\\modified\\Persephone.txt",
+    "total_chunks": 7,
+    "total_chars": 6145,
+    "total_words": 976,
+    "processed_at": "2026-02-12T19:50:55.135491"
+  },
+  "Power_plant": {
+    "file_path": "knowledge_base\\modified\\Power_plant.txt",
+    "total_chunks": 6,
+    "total_chars": 3948,
+    "total_words": 610,
+    "processed_at": "2026-02-12T19:50:55.135978"
+  },
+  "Real_World": {
+    "file_path": "knowledge_base\\modified\\Real_World.txt",
+    "total_chunks": 40,
+    "total_chars": 27791,
+    "total_words": 4376,
+    "processed_at": "2026-02-12T19:50:55.137274"
+  },
+  "Red_pill": {
+    "file_path": "knowledge_base\\modified\\Red_pill.txt",
+    "total_chunks": 9,
+    "total_chars": 6264,
+    "total_words": 1005,
+    "processed_at": "2026-02-12T19:50:55.137829"
+  },
+  "Residual_self_image": {
+    "file_path": "knowledge_base\\modified\\Residual_self_image.txt",
+    "total_chunks": 5,
+    "total_chars": 3456,
+    "total_words": 539,
+    "processed_at": "2026-02-12T19:50:55.138220"
+  },
+  "Sentinel": {
+    "file_path": "knowledge_base\\modified\\Sentinel.txt",
+    "total_chunks": 7,
+    "total_chars": 4749,
+    "total_words": 730,
+    "processed_at": "2026-02-12T19:50:55.138702"
+  },
+  "Seraph": {
+    "file_path": "knowledge_base\\modified\\Seraph.txt",
+    "total_chunks": 18,
+    "total_chars": 14840,
+    "total_words": 2346,
+    "processed_at": "2026-02-12T19:50:55.139402"
+  },
+  "Source": {
+    "file_path": "knowledge_base\\modified\\Source.txt",
+    "total_chunks": 2,
+    "total_chars": 1711,
+    "total_words": 259,
+    "processed_at": "2026-02-12T19:50:55.139717"
+  },
+  "The_Architect": {
+    "file_path": "knowledge_base\\modified\\The_Architect.txt",
+    "total_chunks": 20,
+    "total_chars": 14628,
+    "total_words": 2341,
+    "processed_at": "2026-02-12T19:50:55.140533"
+  },
+  "The_Matrix": {
+    "file_path": "knowledge_base\\modified\\The_Matrix.txt",
+    "total_chunks": 33,
+    "total_chars": 28169,
+    "total_words": 4300,
+    "processed_at": "2026-02-12T19:50:55.142546"
+  },
+  "The_One": {
+    "file_path": "knowledge_base\\modified\\The_One.txt",
+    "total_chunks": 22,
+    "total_chars": 15521,
+    "total_words": 2568,
+    "processed_at": "2026-02-12T19:50:55.144195"
+  },
+  "The_Oracle": {
+    "file_path": "knowledge_base\\modified\\The_Oracle.txt",
+    "total_chunks": 13,
+    "total_chars": 11950,
+    "total_words": 1914,
+    "processed_at": "2026-02-12T19:50:55.145558"
+  },
+  "Trinity": {
+    "file_path": "knowledge_base\\modified\\Trinity.txt",
+    "total_chunks": 20,
+    "total_chars": 17872,
+    "total_words": 2888,
+    "processed_at": "2026-02-12T19:50:55.147115"
+  },
+  "Zion": {
+    "file_path": "knowledge_base\\modified\\Zion.txt",
+    "total_chunks": 10,
+    "total_chars": 8031,
+    "total_words": 1317,
+    "processed_at": "2026-02-12T19:50:55.148060"
+  }
+}
